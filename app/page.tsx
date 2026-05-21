@@ -28,7 +28,7 @@ export default function HomePage() {
       <section className="relative z-10 flex flex-col items-center justify-center text-center px-6 pt-24 pb-32">
         <div className="mb-8 relative">
           <img
-            src="https://images.unsplash.com/photo-1545239351-1141bd82e8a6?q=80&w=1200&auto=format&fit=crop"
+            src="https://www.pixiv.net/artworks/139196775"
             alt="anime"
             className="w-40 h-40 rounded-full object-cover border-4 border-pink-400 shadow-2xl shadow-pink-500/30"
           />
@@ -37,11 +37,11 @@ export default function HomePage() {
         </div>
 
         <h2 className="text-5xl md:text-7xl font-extrabold bg-gradient-to-r from-pink-400 via-purple-400 to-cyan-400 bg-clip-text text-transparent mb-6">
-          二次元开发者主页
+          凛的第一个开发者主页
         </h2>
 
         <p className="max-w-2xl text-zinc-300 text-lg leading-8 mb-8">
-          热爱 AI、VR、游戏与 Web 开发。正在构建属于自己的赛博空间。
+          热爱 AI、二次元、游戏与 Web 开发。正在构建属于自己的赛博空间中...
         </p>
 
         <div className="flex gap-4 flex-wrap justify-center">
@@ -90,7 +90,7 @@ export default function HomePage() {
         <div className="grid md:grid-cols-3 gap-8">
           <div className="bg-white/5 border border-white/10 rounded-3xl p-6 backdrop-blur-xl hover:-translate-y-2 transition duration-300">
             <h4 className="text-2xl font-bold mb-4 text-pink-400">
-              AI 聊天助手
+              QQ 聊天助手 (待上线)
             </h4>
             <p className="text-zinc-300 leading-7">
               一个可以接入 QQ 与网页端的 AI 聊天项目，支持拟人化对话。
@@ -99,10 +99,10 @@ export default function HomePage() {
 
           <div className="bg-white/5 border border-white/10 rounded-3xl p-6 backdrop-blur-xl hover:-translate-y-2 transition duration-300">
             <h4 className="text-2xl font-bold mb-4 text-cyan-400">
-              VR 世界探索
+              兴趣爱好
             </h4>
             <p className="text-zinc-300 leading-7">
-              记录 VRChat 与 Beat Saber 的体验与设备折腾。
+              音游/画画/电子设备
             </p>
           </div>
 
@@ -122,7 +122,7 @@ export default function HomePage() {
         id="contact"
         className="relative z-10 border-t border-white/10 py-10 text-center text-zinc-400"
       >
-        <p className="mb-2">© 2026 Bronya.dev</p>
+        <p className="mb-2">© 2026 IshtarRin</p>
         <p>Made with Next.js & TailwindCSS</p>
       </footer>
     </main>
